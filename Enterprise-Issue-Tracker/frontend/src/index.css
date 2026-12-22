@@ -1,0 +1,11 @@
+body{font:16px system-ui,sans-serif;background:#eef1f4;color:#17212b;margin:0;padding:24px}
+main{max-width:860px;margin:auto}.auth{max-width:320px;margin:10vh auto;display:grid;gap:10px}
+header,.new,article{display:flex;flex-wrap:wrap;gap:8px;align-items:center}header{justify-content:space-between}
+input,select,button{font:inherit;padding:8px;border:1px solid #aab4bf;border-radius:4px}
+button{background:#1d4e89;color:#fff;cursor:pointer}.link{background:none;border:0;color:#1d4e89;text-decoration:underline}
+.counts b{font-size:2rem;margin:0 4px 0 12px}
+article{background:#fff;padding:12px;margin:8px 0;border-left:6px solid #7a8a99}article div{flex:1 1 280px}
+article.High{border-color:#c0392b}article.Medium{border-color:#d68910}small{display:block;color:#566573}
+nav{display:flex;justify-content:space-between;max-width:1040px;margin:auto}.layout{display:flex;gap:24px;max-width:1040px;margin:auto}
+aside{display:grid;gap:8px;align-content:start;min-width:130px}aside a.active{font-weight:700}.layout main{flex:1;margin:0}
+.badge{border:1px solid;border-radius:12px;padding:2px 10px;font-size:.85rem}@media(max-width:600px){.layout{display:block}aside{display:flex;flex-wrap:wrap}}
