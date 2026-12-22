@@ -1,17 +1,17 @@
-Issue Tracker
+###Issue Tracker
 
-📌 Project Overview
+###📌 Project Overview
 
 Issue Tracker is a web-based application designed to help users create, manage, track, and resolve issues efficiently. It provides an organized way to monitor reported issues and their progress.
 
-🎯 Objectives
+###🎯 Objectives
 
 - Simplify issue reporting and tracking.
 - Maintain organized issue records.
 - Monitor issue status and progress.
 - Improve issue management efficiency.
 
-✨ Features
+###✨ Features
 
 - Create and report new issues.
 - View and manage reported issues.
@@ -19,11 +19,11 @@ Issue Tracker is a web-based application designed to help users create, manage, 
 - Update and resolve issues.
 - User-friendly interface.
 
-🛠️ Technologies Used
+###🛠️ Technologies Used
 
 Add the programming languages, frameworks, databases, and tools used in this project.
 
-⚙️ Installation and Setup
+###⚙️ Installation and Setup
 
 1. Clone the repository:
    
@@ -37,11 +37,11 @@ Add the programming languages, frameworks, databases, and tools used in this pro
 
 4. Run the application using the appropriate command for your project.
 
-📸 Screenshots
+###📸 Screenshots
 
 Add screenshots of your application's interface here.
 
-🚀 Future Enhancements
+###🚀 Future Enhancements
 
 - User authentication and authorization.
 - Issue priority management.
